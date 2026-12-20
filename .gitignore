@@ -1,0 +1,21 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userprefs
+
+# Gizli bilgiler: bu projede API anahtarı kullanılmaz (yerel Ollama), ileride eklenirse repoya girmesin
+appsettings.local.json
+secrets.json
+*.key
+.env
+
+# Kullanıcının kaydettiği sohbetler
+sohbet_*.json
+
+# Diğer
+*.log
+Thumbs.db
+desktop.ini
