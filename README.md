@@ -13,7 +13,7 @@ Nesne Tabanlı Programlama (YMH219) dersi için geliştirilmiş, bir büyük dil
 ## Kullanılan Model / Servis ve Teknolojiler
 
 - **LLM servisi:** [Ollama](https://ollama.com) (yerel, ücretsiz) — REST API: `POST /api/chat` ve `GET /api/tags`
-- **Kullanılan model:** llama3.2:1b (örn. `llama3.2:1b`)
+- **Kullanılan model:** llama3.2:1b
 - **Neden yerel model?** Ücretsizdir, internet gerektirmez ve **API anahtarı kullanılmaz**; bu yüzden depoda gizli bilgi yoktur.
 - C# / .NET 10 (`net10.0-windows`), Windows Forms, Visual Studio 2026
 - `HttpClient`, `async/await`, `System.Text.Json`
